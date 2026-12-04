@@ -1,7 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.appforge.iii">
+    package="com.appforge.uuuu">
     <application
-        android:label="iii"
+        android:label="uuuu"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
