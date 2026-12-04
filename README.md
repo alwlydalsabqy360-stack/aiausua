@@ -1,2 +1,8 @@
-# إدارة مهام
-تطبيق احترافي لإدارة المهام اليومية مبني باستخدام Flutter 3.x و Material 3.
+# uuuu
+
+uuuu built with AppForge Studio
+
+- **Package ID:** `com.appforge.uuuu`
+- **Version:** `1.0.0+1`
+- **Platform:** Android (Flutter)
+- **CI/CD:** GitHub Actions (`.github/workflows/appforge-flutter-apk-debug.yml`)
